@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: pdf-compare
+    runtime: docker
+    plan: free
+    healthCheckPath: /
+    envVars:
+      - key: OCR_LANG
+        value: eng
