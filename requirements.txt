@@ -1,9 +1,0 @@
-Flask==3.1.1
-gunicorn==23.0.0
-PyMuPDF==1.26.1
-scikit-learn==1.6.1
-joblib==1.5.1
-numpy<2.3
-fastembed>=0.6.0,<0.8
-pytesseract==0.3.13
-Pillow>=10.4,<12
